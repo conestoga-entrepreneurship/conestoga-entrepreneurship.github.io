@@ -1,6 +1,6 @@
 # Conestoga Entrepreneurship Collective
 
-The [Conestoga Entrepreneurship Collective](https://www.entrepreneurshipcollective.ca/) helps people build something real: launch a venture, build a freelance business, or develop the skills to succeed in professional sales. If you're willing to take action and learn by doing, you belong here.
+The [Conestoga Entrepreneurship Collective](https://www.entrepreneurshipcollective.ca/) helps Conestoga students and alumni turn ideas into businesses.
 
 This account is a collection of free, useful resources for startups and founders.
 
